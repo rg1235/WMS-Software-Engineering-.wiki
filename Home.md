@@ -1,4 +1,4 @@
-#Cubical WMS-Software-Engineering
+# Cubical WMS-Software-Engineering
 ## **Stakeholders:**
 1. Executive leadership
 2. IT leaders
