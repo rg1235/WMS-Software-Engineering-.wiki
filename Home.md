@@ -3,8 +3,7 @@
 1. Executive leadership
 2. IT leaders
 3. Warehouse Managers
-4. Sales managers
-5. Developers
+4. Developers
 
 ## **Product Backlog:**
 |ID|Backlog Item                                                                                             |Priority|
