@@ -22,4 +22,5 @@
 |12.|As a __client__, I can view my __inventory__ repor                                                      |4       |
 |13.|As a __receiver__ or order packer, I can report damages.                                                |4       | |14.|As a warehouse manager/admin/client/receiver/__packer__, I can log into the system.                     |1       |
 |15.|As a admin/warehouse manager, I can locate an item in the warehouse.                                    |2       |
-|16.|As a receiver, I can **__assign__** the desired location for the incoming stock.                        |3       |
+|16.|As a receiver, I can assign the desired location for the incoming stock.                                |3       |
+|17.|As a **picker**, I can find the location of any stock.                                                  |3       |
