@@ -22,4 +22,4 @@
 |12.|As a client, I can view my inventory report.                                                            |4       |
 |13.|As a receiver or order packer, I can report damages.                                                    |4       | |14.|As a warehouse manager/admin/client/receiver/packer, I can log into the system.                         |1       |
 |15.|As a admin/warehouse manager, I can locate an item in the warehouse.                                    |2       |
-|16.|As a receiver, I can find the desired location for the incoming stock.                                  |3       |
+|16.|As a receiver, I can _assign_ the desired location for the incoming stock.                              |3       |
