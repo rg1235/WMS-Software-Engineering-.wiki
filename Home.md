@@ -10,7 +10,7 @@
 |---|--------------------------------------------------------------------------------------------------------|--------|
 |1. |As a __warehouse manager__, I can add items (stocks) to the warehouse.                                  |1       |
 |2. |As a warehouse manager, I can add supplier.                                                             |1       |
-|3. |As a warehouse manager, I can add client.                                                               |1       |
+|3. |As a warehouse manager, I can add __client__.                                                               |1       |
 |4. |As a warehouse manager, I can view stock details.                                                       |1       |
 |5. |As a warehouse manager, I can view transactions and transaction details of any particular transaction.  |2       |
 |6. |As a warehouse manager, I can view monthly report.                                                      |2       |
